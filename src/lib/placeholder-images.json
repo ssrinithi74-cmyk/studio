@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "dashboard-hero",
+      "description": "A person working out, to be used on the dashboard",
+      "imageUrl": "https://images.unsplash.com/photo-1634788699201-77bbb9428ab6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmaXRuZXNzJTIwd29ya291dHxlbnwwfHx8fDE3NTg4MzA0NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness workout"
+    },
+    {
+      "id": "push-up",
+      "description": "Demonstration of a push-up",
+      "imageUrl": "https://images.unsplash.com/photo-1623804454517-3a08bedac511?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdXNodXAlMjBleGVyY2lzZXxlbnwwfHx8fDE3NTg4NTA2ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pushup exercise"
+    },
+    {
+      "id": "squat",
+      "description": "Demonstration of a squat",
+      "imageUrl": "https://images.unsplash.com/photo-1758274532057-78a02ead8f04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcXVhdCUyMGV4ZXJjaXNlfGVufDB8fHx8MTc1ODc4NTA2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "squat exercise"
+    },
+    {
+      "id": "plank",
+      "description": "Demonstration of a plank",
+      "imageUrl": "https://images.unsplash.com/photo-1717821681365-36b0da044a75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwbGFuayUyMGV4ZXJjaXNlfGVufDB8fHx8MTc1ODg3NDc3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plank exercise"
+    },
+    {
+      "id": "dumbbell-curl",
+      "description": "Demonstration of a dumbbell curl",
+      "imageUrl": "https://images.unsplash.com/photo-1605180427725-95e306fc0e9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkdW1iYmVsbCUyMGN1cmx8ZW58MHx8fHwxNzU4ODc5NTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dumbbell curl"
+    },
+    {
+      "id": "jumping-jacks",
+      "description": "Demonstration of jumping jacks",
+      "imageUrl": "https://images.unsplash.com/photo-1538344126109-fa877575433d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqdW1waW5nJTIwamFja3N8ZW58MHx8fHwxNzU4ODMyNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jumping jacks"
+    },
+    {
+      "id": "default-exercise",
+      "description": "A generic exercise image",
+      "imageUrl": "https://images.unsplash.com/photo-1634144646738-809a0f8897c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxleGVyY2lzZSUyMGZpdG5lc3N8ZW58MHx8fHwxNzU4ODYyNTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "exercise fitness"
+    }
+  ]
 }
